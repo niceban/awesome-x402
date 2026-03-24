@@ -323,6 +323,8 @@ Real-world use cases and implementation patterns. The x402 protocol has seen **1
 
 ## 🤖 AI Agent Integration
 
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
+
 Enable AI agents to make autonomous payments.
 
 ### GPU Inference APIs
